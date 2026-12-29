@@ -1,6 +1,6 @@
 import { createDecipheriv } from "node:crypto";
 
-const SOURCE = "https://raw.githubusercontent.com/huyhq92/m3u/refs/heads/main/hmtv1.m3u";
+const SOURCE = "https://raw.githubusercontent.com/huyhq92/m3u/refs/heads/main/output.m3u";
 
 const M = [58,145,7,196,94,40,189,99,240,75,134,29,169,82,222,119];
 const D = [235,132,249,36,243,151,181,189,217,160,87,195,253,105,42,254,203,208,228,22,78,137,88,1,252,76,156,237,73,86,50,86];
